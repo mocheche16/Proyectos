@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Conversor de Temperatura</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+    <div class="container">
+        <div class="converter-card">
+            <div class="card-header">
+                <div class="icon">
+                    <i class="fas fa-temperature-high"></i>
+                </div>
+                <h1>Conversor de Temperatura</h1>
+                <p>Convierte entre Celsius, Fahrenheit y Kelvin</p>
+            </div>
+            
+            <div class="converter-form">
+                <div class="input-group">
+                    <label for="value-input">Valor</label>
+                    <input type="number" id="value-input" placeholder="Ingresa la temperatura" step="any">
+                </div>
+                
+                <div class="units-grid">
+                    <div class="unit-select">
+                        <label for="from-unit">De</label>
+                        <select id="from-unit">
+                            <option value="celsius">Celsius (°C)</option>
+                            <option value="fahrenheit">Fahrenheit (°F)</option>
+                            <option value="kelvin">Kelvin (K)</option>
+                        </select>
+                    </div>
+                    
+                    <button class="swap-btn" id="swap-btn" title="Intercambiar unidades">
+                        <i class="fas fa-exchange-alt"></i>
+                    </button>
+                    
+                    <div class="unit-select">
+                        <label for="to-unit">A</label>
+                        <select id="to-unit">
+                            <option value="fahrenheit">Fahrenheit (°F)</option>
+                            <option value="celsius">Celsius (°C)</option>
+                            <option value="kelvin">Kelvin (K)</option>
+                        </select>
+                    </div>
+                </div>
+                
+                <button class="convert-btn" id="convert-btn">Convertir</button>
+            </div>
+            
+            <div id="result" class="result hidden">
+                <div class="result-label">Resultado</div>
+                <div class="result-value" id="result-value">0 °F</div>
+                <div class="result-formula" id="result-formula"></div>
+            </div>
+        </div>
+        
+        <div class="reference-card">
+            <h3>Referencia de Temperaturas</h3>
+            <div class="reference-list">
+                <div class="reference-item">
+                    <span class="ref-temp">0°C</span>
+                    <span class="ref-desc">Punto de congelación del agua</span>
+                </div>
+                <div class="reference-item">
+                    <span class="ref-temp">100°C</span>
+                    <span class="ref-desc">Punto de ebullición del agua</span>
+                </div>
+                <div class="reference-item">
+                    <span class="ref-temp">37°C</span>
+                    <span class="ref-desc">Temperatura corporal normal</span>
+                </div>
+                <div class="reference-item">
+                    <span class="ref-temp">-273.15°C</span>
+                    <span class="ref-desc">Cero absoluto</span>
+                </div>
+            </div>
+        </div>
+    </div>
+    <script src="js/main.js"></script>
+</body>
+</html>

@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Mis Tareas - Gestor de Tareas</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+    <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+    <div class="container">
+        <header class="header">
+            <h1>Mis Tareas</h1>
+            <p class="subtitle">Organiza tu día de forma efectiva</p>
+        </header>
+        
+        <div class="input-section">
+            <form id="task-form">
+                <input type="text" id="task-input" placeholder="¿Qué necesitas hacer?" required>
+                <button type="submit" class="btn-add">
+                    <i class="fas fa-plus"></i>
+                </button>
+            </form>
+        </div>
+        
+        <div class="filters">
+            <button class="filter-btn active" data-filter="all">Todas</button>
+            <button class="filter-btn" data-filter="pending">Pendientes</button>
+            <button class="filter-btn" data-filter="completed">Completadas</button>
+        </div>
+        
+        <div class="stats-bar">
+            <div class="stat-item">
+                <span class="stat-number" id="total-tasks">0</span>
+                <span class="stat-label">Total</span>
+            </div>
+            <div class="stat-item">
+                <span class="stat-number" id="pending-tasks">0</span>
+                <span class="stat-label">Pendientes</span>
+            </div>
+            <div class="stat-item">
+                <span class="stat-number" id="completed-tasks">0</span>
+                <span class="stat-label">Completadas</span>
+            </div>
+        </div>
+        
+        <ul id="task-list" class="task-list"></ul>
+        
+        <div id="empty-state" class="empty-state hidden">
+            <i class="fas fa-clipboard-list"></i>
+            <p>No hay tareas todavía</p>
+            <span>Agrega tu primera tarea arriba</span>
+        </div>
+        
+        <button id="clear-completed" class="btn-clear-completed hidden">
+            <i class="fas fa-trash"></i> Eliminar completadas
+        </button>
+    </div>
+    
+    <script src="js/main.js"></script>
+</body>
+</html>

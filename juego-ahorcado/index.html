@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Juego del Ahorcado</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+    <div class="container">
+        <header class="header">
+            <h1>El Ahorcado</h1>
+            <div class="stats">
+                <div class="stat">
+                    <span class="stat-label">Puntaje</span>
+                    <span class="stat-value" id="score">0</span>
+                </div>
+                <div class="stat">
+                    <span class="stat-label">Racha</span>
+                    <span class="stat-value" id="streak">0</span>
+                </div>
+            </div>
+        </header>
+        
+        <div class="game-area">
+            <div class="hangman">
+                <svg viewBox="0 0 200 250" class="hangman-svg">
+                    <line x1="20" y1="240" x2="180" y2="240" class="base" />
+                    <line x1="50" y1="240" x2="50" y2="20" class="pole" />
+                    <line x1="50" y1="20" x2="140" y2="20" class="top" />
+                    <line x1="140" y1="20" x2="140" y2="50" class="rope" />
+                    <circle cx="140" cy="70" r="20" class="figure-part head" />
+                    <line x1="140" y1="90" x2="140" y2="150" class="figure-part body" />
+                    <line x1="140" y1="110" x2="110" y2="130" class="figure-part arm-left" />
+                    <line x1="140" y1="110" x2="170" y2="130" class="figure-part arm-right" />
+                    <line x1="140" y1="150" x2="120" y2="190" class="figure-part leg-left" />
+                    <line x1="140" y1="150" x2="160" y2="190" class="figure-part leg-right" />
+                </svg>
+            </div>
+            
+            <div class="word-display">
+                <div id="word" class="word"></div>
+                <div id="hint" class="hint"></div>
+            </div>
+            
+            <div class="attempts">
+                <span>Intentos restantes: </span>
+                <span id="attempts">6</span>
+            </div>
+        </div>
+        
+        <div class="keyboard" id="keyboard"></div>
+        
+        <div id="modal" class="modal hidden">
+            <div class="modal-content">
+                <h2 id="modal-title"></h2>
+                <p id="modal-message"></p>
+                <p id="modal-word" class="word-reveal"></p>
+                <button id="modal-btn" class="btn-play-again">Jugar de nuevo</button>
+            </div>
+        </div>
+        
+        <div class="controls">
+            <button id="new-game" class="btn-new-game">Nueva Palabra</button>
+            <button id="hint-btn" class="btn-hint">Pista (-1 intento)</button>
+        </div>
+    </div>
+    <script src="js/main.js"></script>
+</body>
+</html>
